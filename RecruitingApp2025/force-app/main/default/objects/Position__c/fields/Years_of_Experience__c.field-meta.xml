@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Years_of_Experience__c</fullName>
+    <label>Years of Experience</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Fresher(0-2Years)</fullName>
+                <default>false</default>
+                <label>Fresher(0-2Years)</label>
+            </value>
+            <value>
+                <fullName>mid_level</fullName>
+                <default>false</default>
+                <label>Mid Level(2-5 Years)</label>
+            </value>
+            <value>
+                <fullName>senior</fullName>
+                <default>false</default>
+                <label>Senior(5 -10Years)</label>
+            </value>
+            <value>
+                <fullName>director</fullName>
+                <default>false</default>
+                <label>Director(10+ years)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
